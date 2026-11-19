@@ -1,6 +1,6 @@
 # Minimap Size
 
-A bigger HUD minimap.
+Resize the HUD minimap.
 
 ![Minimap Size](https://raw.githubusercontent.com/m3rcur1e/minimap-size/media/minimap-size.webp)
 
