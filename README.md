@@ -8,4 +8,4 @@ A bigger HUD minimap.
 
 In **Settings › Minimap Size** (or **Cur1e Mods**):
 
-- minimap size (100–300% of vanilla)
+- minimap size (5–400% of vanilla)
